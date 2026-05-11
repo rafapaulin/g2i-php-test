@@ -1,0 +1,116 @@
+{
+  "products": [
+    {
+      "productId": "p_1",
+      "productTitle": "Tirzepatide Injection",
+      "productSlug": "tirzepatide-injection",
+      "medication_type": "injection",
+      "plans": [
+        {
+          "planId": "plan_tirz_inj_m2m",
+          "label": "Month-to-Month",
+          "priceId": "price_1TVj1mE2e1h05cl1wuTx2uEc",
+          "totalPrice": 399,
+          "discountedPrice": 197,
+          "staticPrice": 279,
+          "coupon_id": "YUkwSCHi",
+          "static_coupon_id": "4a8qE68O"
+        },
+        {
+          "planId": "plan_tirz_inj_3mo",
+          "label": "3-Month Plan",
+          "priceId": "price_1TVj1nE2e1h05cl1OIsz3IrL",
+          "totalPrice": 1099,
+          "discountedPrice": 547,
+          "staticPrice": 799,
+          "coupon_id": "wTJQKugh",
+          "static_coupon_id": "wtltHX8r"
+        }
+      ]
+    },
+    {
+      "productId": "p_2",
+      "productTitle": "Semaglutide Injection",
+      "productSlug": "semaglutide-injection",
+      "medication_type": "injection",
+      "plans": [
+        {
+          "planId": "plan_sema_inj_m2m",
+          "label": "Month-to-Month",
+          "priceId": "price_1TVl0fE2e1h05cl1dqBnboas",
+          "totalPrice": 299,
+          "discountedPrice": 167,
+          "staticPrice": 229,
+          "coupon_id": "I26SbdAm",
+          "static_coupon_id": "TwRG9Km9"
+        },
+        {
+          "planId": "plan_sema_inj_3mo",
+          "label": "3-Month Plan",
+          "priceId": "price_1TVl0hE2e1h05cl1KXCf2a6O",
+          "totalPrice": 799,
+          "discountedPrice": 447,
+          "staticPrice": 599,
+          "coupon_id": "OKD8udSs",
+          "static_coupon_id": "xP0M40pK"
+        }
+      ]
+    },
+    {
+      "productId": "p_3",
+      "productTitle": "Tirzepatide Tablets",
+      "productSlug": "tirzepatide-tablets",
+      "medication_type": "tablets",
+      "plans": [
+        {
+          "planId": "plan_tirz_tab_m2m",
+          "label": "Month-to-Month",
+          "priceId": "price_1TVl0jE2e1h05cl1POI1nvxZ",
+          "totalPrice": 399,
+          "discountedPrice": 297,
+          "staticPrice": null,
+          "coupon_id": "I73SjE9f",
+          "static_coupon_id": null
+        },
+        {
+          "planId": "plan_tirz_tab_3mo",
+          "label": "3-Month Plan",
+          "priceId": "price_1TVl0kE2e1h05cl1K8sNeLjO",
+          "totalPrice": 1099,
+          "discountedPrice": 797,
+          "staticPrice": null,
+          "coupon_id": "VHcwGFwe",
+          "static_coupon_id": null
+        }
+      ]
+    },
+    {
+      "productId": "p_4",
+      "productTitle": "Semaglutide Tablets",
+      "productSlug": "semaglutide-tablets",
+      "medication_type": "tablets",
+      "plans": [
+        {
+          "planId": "plan_sema_tab_m2m",
+          "label": "Month-to-Month",
+          "priceId": "price_1TVl0mE2e1h05cl1oBhNyinq",
+          "totalPrice": 299,
+          "discountedPrice": 267,
+          "staticPrice": null,
+          "coupon_id": "KpDwWYqM",
+          "static_coupon_id": null
+        },
+        {
+          "planId": "plan_sema_tab_3mo",
+          "label": "3-Month Plan",
+          "priceId": "price_1TVl0nE2e1h05cl1pu4BevsN",
+          "totalPrice": 799,
+          "discountedPrice": 597,
+          "staticPrice": null,
+          "coupon_id": "56JYTiO4",
+          "static_coupon_id": null
+        }
+      ]
+    }
+  ]
+}
